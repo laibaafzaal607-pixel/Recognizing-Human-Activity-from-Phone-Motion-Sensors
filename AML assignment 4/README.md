@@ -10,7 +10,7 @@
 ## Group Members
 
 - **Muhammad Ali**
-- **Liaba Afzaal**
+- **Laiba Afzaal**
 
 ---
 
